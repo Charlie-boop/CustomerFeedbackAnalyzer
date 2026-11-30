@@ -20,7 +20,7 @@ The application accepts customer feedback datasets in CSV format, allowing users
 
 For demonstration and evaluation purposes, the following dataset was used:
 
-- **Data Source:** ![Coded-in Sample Data](/src/lib/sample-data.ts)
+- **Data Source:** [Coded-in Sample Data](/src/lib/sample-data.ts)
 - **Dataset:** Harbor Street Cafe Reviews (fictitious data)
 - **Number of Records:** 44 sample records
 - **Data Description:** A small dataset built into the application to test the app's functionality and features.
@@ -55,7 +55,7 @@ Identifies frequently discussed topics and recurring positive and negative expre
 
 Allows users to examine individual reviews and investigate the underlying feedback associated with identified patterns.
 
-[!Sample Review Explorer](screenshots/Reviews%20Browser%20Screenshot.png)
+![Sample Review Explorer](screenshots/Reviews%20Browser%20Screenshot.png)
 
 ## Data Insights
 
